@@ -1,6 +1,6 @@
 # Moodle Login CAPTCHA Plugin
 
-This plugin adds a Gregwar CAPTCHA to the Moodle login form and keeps the logic self-contained in `auth/captcha`.
+This plugin adds a Gregwar CAPTCHA to the Moodle login form.
 
 ## Features
 
