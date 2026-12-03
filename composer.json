@@ -1,0 +1,13 @@
+{
+    "name": "chc/moodle-auth-captcha",
+    "description": "Gregwar Captcha login plugin for Moodle",
+    "type": "library",
+    "require": {
+        "gregwar/captcha": "^1.2"
+    },
+    "autoload": {
+        "psr-4": {
+            "Chc\\AuthCaptcha\\": "classes/"
+        }
+    }
+}
