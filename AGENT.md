@@ -13,11 +13,14 @@ This plugin adds a Gregwar CAPTCHA to the Moodle login page without modifying Mo
 
 - `auth.php` — authentication validation before login continues
 - `captcha.php` — generates the CAPTCHA image
-- `lib.php` — injects the CAPTCHA into the login page
+- `lib.php` — injects the CAPTCHA template and AMD module into the login page
 - `settings.php` — admin configuration screen
 - `db/hooks.php` — Moodle hook registration
 - `classes/hook_callbacks.php` — output injection callback
-- `classes/hooks/output/before_http_headers.php` — fail-closed validation hook
+- `classes/privacy/provider.php` — null Privacy API provider
+- `templates/captcha.mustache` — CAPTCHA form markup
+- `amd/src/captcha.js` — CAPTCHA initialization and reload behavior
+- `thirdpartylibs.xml` — bundled third-party library documentation
 - `lang/en/auth_captcha.php` — English strings
 - `lang/zh_hk/auth_captcha.php` — Hong Kong Traditional Chinese strings
 - `lang/zh_cn/auth_captcha.php` — Simplified Chinese strings
@@ -45,4 +48,6 @@ For example, if LDAP is used, the site auth chain must include `captcha` alongsi
 
 - This plugin is designed to complement existing auth methods.
 - It does not require theme or core modifications.
-- The validation is intentionally fail-closed: incorrect or missing CAPTCHA input stops login.
+- CAPTCHA validation is intentionally fail-closed: incorrect or missing CAPTCHA input stops login.
+- Validation runs only in `loginpage_hook()` on login submissions, not through a separate HTTP-header hook.
+- Login form markup is rendered with Moodle templates and client behavior uses an AMD module.

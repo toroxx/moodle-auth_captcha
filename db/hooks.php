@@ -30,9 +30,4 @@ $callbacks = [
         'callback' => \auth_captcha\hook_callbacks::class . '::before_footer_html_generation',
         'priority' => 0,
     ],
-    [
-        'hook' => \core\hook\output\before_http_headers::class,
-        'callback' => \auth_captcha\hooks\output\before_http_headers::class . '::callback',
-        'priority' => 0,
-    ],
 ];
