@@ -24,6 +24,11 @@
 
 defined('MOODLE_INTERNAL') || die();
 
+/**
+ * Render the CAPTCHA widget before the footer on the login page.
+ *
+ * @return string HTML output to inject before the footer.
+ */
 function auth_captcha_before_footer(): string {
     global $PAGE, $OUTPUT;
 

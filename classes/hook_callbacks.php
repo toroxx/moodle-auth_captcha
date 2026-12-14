@@ -27,8 +27,19 @@ namespace auth_captcha;
 use core\hook\output\before_footer_html_generation;
 
 defined('MOODLE_INTERNAL') || die();
-
+/**
+ * Hook callbacks for auth_captcha.
+ *
+ * @package    auth_captcha
+ * @copyright  2026 Lawrence Lau <m@psi.tv>
+ * @license    http://gnu.org GNU GPL v3 or later
+ */
 class hook_callbacks {
+    /**
+     * Inject CAPTCHA HTML before the footer is generated.
+     *
+     * @param before_footer_html_generation $hook Hook instance.
+     */
     public static function before_footer_html_generation(before_footer_html_generation $hook): void {
         $html = auth_captcha_before_footer();
         if ($html !== '') {

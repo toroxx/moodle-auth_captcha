@@ -26,27 +26,41 @@ defined('MOODLE_INTERNAL') || die();
 
 require_once($CFG->libdir . '/authlib.php');
 
+/**
+ * Authentication plugin for login CAPTCHA.
+ */
 class auth_plugin_captcha extends auth_plugin_base
 {
-
-    public function __construct()
-    {
+    /**
+     * Constructor for the CAPTCHA authentication plugin.
+     */
+    public function __construct() {
         $this->authtype = 'captcha';
         $this->config = get_config('auth_captcha');
     }
 
-    public function is_internal(): bool
-    {
+    /**
+     * Indicates whether this authentication plugin is internal.
+     *
+     * @return bool False, as this is an external authentication plugin.
+     */
+    public function is_internal(): bool {
         return false;
     }
 
-    public function prevent_local_passwords(): bool
-    {
+    /**
+     * Indicates whether local passwords should be prevented.
+     *
+     * @return bool False, as local passwords are allowed.
+     */
+    public function prevent_local_passwords(): bool {
         return false;
     }
 
-    public function loginpage_hook()
-    {
+    /**
+     * Hook called on the login page to validate the CAPTCHA.
+     */
+    public function loginpage_hook() {
         global $frm, $errormsg, $errorcode, $SESSION, $CFG;
 
         $username = optional_param('username', '', PARAM_RAW);
@@ -74,8 +88,14 @@ class auth_plugin_captcha extends auth_plugin_base
         }
     }
 
-    public function user_login($username, $password)
-    {
+    /**
+     * Validates the user login credentials.
+     *
+     * @param string $username The username.
+     * @param string $password The password.
+     * @return bool False, as this plugin does not handle actual authentication.
+     */
+    public function user_login($username, $password) {
         return false;
     }
 }

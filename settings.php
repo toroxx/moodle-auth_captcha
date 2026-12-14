@@ -25,32 +25,44 @@
 defined('MOODLE_INTERNAL') || die();
 
 if ($ADMIN->fulltree) {
-    $settings->add(new admin_setting_heading('auth_captcha/pluginname',
+    $settings->add(new admin_setting_heading(
+        'auth_captcha/pluginname',
         get_string('pluginname', 'auth_captcha'),
-        get_string('auth_captchadescription', 'auth_captcha')));
+        get_string('auth_captchadescription', 'auth_captcha')
+    ));
 
- 
 
-    $settings->add(new admin_setting_configtext('auth_captcha/length',
+
+    $settings->add(new admin_setting_configtext(
+        'auth_captcha/length',
         get_string('length', 'auth_captcha'),
-        get_string('length_desc', 'auth_captcha'), 4, PARAM_INT));
+        get_string('length_desc', 'auth_captcha'),
+        4,
+        PARAM_INT
+    ));
 
-    $settings->add(new admin_setting_configtext('auth_captcha/charset',
+    $settings->add(new admin_setting_configtext(
+        'auth_captcha/charset',
         get_string('charset', 'auth_captcha'),
         get_string('charset_desc', 'auth_captcha'),
         '0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ',
-        PARAM_RAW));
+        PARAM_RAW
+    ));
 
 
     $sampleurl = (new moodle_url('/auth/captcha/captcha.php', ['sample' => 1]))->out(false);
     $samplehtml = '<div class="auth-captcha-sample">'
-        . '<img id="auth-captcha-sample-image" src="' . s($sampleurl) . '?t=' . time() . '" alt="" class="border" style="max-width:180px; height:auto;" />'
-        . '<div class="mt-2"><button type="button" class="btn btn-secondary btn-sm" onclick="document.getElementById(\'auth-captcha-sample-image\').src = \'' . s($sampleurl) . '?t=\' + Date.now();">'
+        . '<img id="auth-captcha-sample-image" src="' . s($sampleurl) . '?t=' . time() . '" alt="" '
+        . ' class="border" style="max-width:180px; height:auto;" />'
+        . '<div class="mt-2"><button type="button" class="btn btn-secondary btn-sm" '
+        . ' onclick="document.getElementById(\'auth-captcha-sample-image\').src = \'' . s($sampleurl) . '?t=\' + Date.now();">'
         . s(get_string('captchareload', 'auth_captcha'))
         . '</button></div>'
         . '</div>';
 
-    $settings->add(new admin_setting_heading('auth_captcha/sample',
+    $settings->add(new admin_setting_heading(
+        'auth_captcha/sample',
         get_string('sample', 'auth_captcha'),
-        $samplehtml));
+        $samplehtml
+    ));
 }
