@@ -39,3 +39,4 @@ $string['sample'] = '預覽';
 $string['sample_help'] = '此預覽用於測試目前設定的驗證碼效果。';
 $string['captchainvalid'] = '驗證碼錯誤，請重新輸入。';
 $string['captcha_disabled'] = '登入驗證碼已停用。';
+$string['privacy:metadata'] = '登入驗證碼驗證外掛程式不會儲存個人資料。';

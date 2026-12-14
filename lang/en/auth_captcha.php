@@ -37,3 +37,4 @@ $string['sample'] = 'Preview';
 $string['sample_help'] = 'This preview shows a sample captcha for testing the current configuration.';
 $string['captchainvalid'] = 'The captcha answer is incorrect. Please try again.';
 $string['captcha_disabled'] = 'The login captcha is disabled.';
+$string['privacy:metadata'] = 'The Login captcha authentication plugin does not store personal data.';

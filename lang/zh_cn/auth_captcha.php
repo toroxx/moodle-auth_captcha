@@ -39,3 +39,4 @@ $string['sample'] = '预览';
 $string['sample_help'] = '此预览用于测试目前设置的验证码效果。';
 $string['captchainvalid'] = '验证码错误，请重新输入。';
 $string['captcha_disabled'] = '登录验证码已停用。';
+$string['privacy:metadata'] = '登录验证码认证插件不会储存个人资料。';
