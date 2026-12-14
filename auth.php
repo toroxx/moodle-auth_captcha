@@ -26,22 +26,27 @@ defined('MOODLE_INTERNAL') || die();
 
 require_once($CFG->libdir . '/authlib.php');
 
-class auth_plugin_captcha extends auth_plugin_base {
+class auth_plugin_captcha extends auth_plugin_base
+{
 
-    public function __construct() {
+    public function __construct()
+    {
         $this->authtype = 'captcha';
         $this->config = get_config('auth_captcha');
     }
 
-    public function is_internal(): bool {
+    public function is_internal(): bool
+    {
         return false;
     }
 
-    public function prevent_local_passwords(): bool {
+    public function prevent_local_passwords(): bool
+    {
         return false;
     }
 
-    public function loginpage_hook() {
+    public function loginpage_hook()
+    {
         global $frm, $errormsg, $errorcode, $SESSION, $CFG;
 
         $username = optional_param('username', '', PARAM_RAW);
@@ -69,7 +74,8 @@ class auth_plugin_captcha extends auth_plugin_base {
         }
     }
 
-    public function user_login($username, $password) {
+    public function user_login($username, $password)
+    {
         return false;
     }
 }

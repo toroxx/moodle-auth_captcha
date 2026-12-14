@@ -22,7 +22,7 @@
  */
 
 export const init = (imageUrl) => {
-    const form = document.querySelector('#login.login-form');
+    const form = document.querySelector('#login.login-form') || document.getElementById('login');
     if (!form || form.querySelector('[name="captcha_answer"]')) {
         return;
     }
@@ -32,7 +32,7 @@ export const init = (imageUrl) => {
         return;
     }
 
-    const wrapper = form.querySelector('.login-form-captcha');
+    const wrapper = document.querySelector('.login-form-captcha');
     if (!wrapper) {
         return;
     }

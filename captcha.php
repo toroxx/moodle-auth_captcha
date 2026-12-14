@@ -25,6 +25,8 @@
 require('../../config.php');
 require_once(__DIR__ . '/vendor/autoload.php');
 
+global $SESSION;
+
 $config = get_config('auth_captcha');
 $sample = optional_param('sample', 0, PARAM_BOOL);
 if (!$sample && !is_enabled_auth('captcha')) {
