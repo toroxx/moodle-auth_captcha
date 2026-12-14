@@ -8,5 +8,4 @@ $baseDir = dirname($vendorDir);
 return array(
     'Symfony\\Component\\Finder\\' => array($vendorDir . '/symfony/finder'),
     'Gregwar\\' => array($vendorDir . '/gregwar/captcha/src/Gregwar'),
-    'Chc\\AuthCaptcha\\' => array($baseDir . '/classes'),
 );

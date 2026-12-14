@@ -15,10 +15,6 @@ class ComposerStaticInit3311cb57238cf3cf02c8cca159fdbcf9
         array (
             'Gregwar\\' => 8,
         ),
-        'C' =>
-        array (
-            'Chc\\AuthCaptcha\\' => 16,
-        ),
     );
 
     public static $prefixDirsPsr4 = array (
@@ -29,10 +25,6 @@ class ComposerStaticInit3311cb57238cf3cf02c8cca159fdbcf9
         'Gregwar\\' =>
         array (
             0 => __DIR__ . '/..' . '/gregwar/captcha/src/Gregwar',
-        ),
-        'Chc\\AuthCaptcha\\' =>
-        array (
-            0 => __DIR__ . '/../..' . '/classes',
         ),
     );
 
