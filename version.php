@@ -24,7 +24,7 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$plugin->version   = 2026120301;
+$plugin->version   = 2026121401;
 $plugin->requires  = 2023100900; // Requires Moodle 4.3
 $plugin->supported = [403, 503]; // Moodle 4.3 to 5.3.
 $plugin->component = 'auth_captcha';

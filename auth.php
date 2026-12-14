@@ -44,11 +44,12 @@ class auth_plugin_captcha extends auth_plugin_base {
     public function loginpage_hook() {
         global $frm, $errormsg, $errorcode, $SESSION, $CFG;
 
-        if (!is_enabled_auth('captcha') || $_SERVER['REQUEST_METHOD'] !== 'POST' || empty($_POST['username'])) {
+        $username = optional_param('username', '', PARAM_RAW);
+        if (!is_enabled_auth('captcha') || $username === '') {
             return;
         }
 
-        if (isset($_POST['username']) && $_POST['username'] === 'guest' && !empty($CFG->guestloginbutton)) {
+        if ($username === 'guest' && !empty($CFG->guestloginbutton)) {
             return;
         }
 

@@ -34,15 +34,12 @@ class before_http_headers {
             return;
         }
 
-        if (!isset($_SERVER['REQUEST_METHOD']) || $_SERVER['REQUEST_METHOD'] !== 'POST') {
+        $username = optional_param('username', '', PARAM_RAW);
+        if ($username === '') {
             return;
         }
 
-        if (empty($_POST['username'])) {
-            return;
-        }
-
-        if (isset($_POST['username']) && $_POST['username'] === 'guest' && !empty($CFG->guestloginbutton)) {
+        if ($username === 'guest' && !empty($CFG->guestloginbutton)) {
             return;
         }
 
