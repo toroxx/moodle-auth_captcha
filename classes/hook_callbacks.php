@@ -26,7 +26,6 @@ namespace auth_captcha;
 
 use core\hook\output\before_footer_html_generation;
 
-defined('MOODLE_INTERNAL') || die();
 /**
  * Hook callbacks for auth_captcha.
  *

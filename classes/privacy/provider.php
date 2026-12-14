@@ -24,8 +24,6 @@
 
 namespace auth_captcha\privacy;
 
-defined('MOODLE_INTERNAL') || die();
-
 /**
  * Privacy Subsystem for auth_captcha implementing null_provider.
  *

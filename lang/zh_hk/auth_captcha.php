@@ -24,19 +24,19 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$string['pluginname'] = '登入驗證碼';
-$string['settings'] = '登入驗證碼設定';
 $string['auth_captchadescription'] = '為標準 Moodle 登入加入 Gregwar 圖片驗證碼。';
+$string['captcha_disabled'] = '登入驗證碼已停用。';
+$string['captchaanswer'] = '輸入驗證碼';
+$string['captchainvalid'] = '驗證碼錯誤，請重新輸入。';
+$string['captchareload'] = '重新產生驗證碼';
+$string['charset'] = '字符集';
+$string['charset_desc'] = '用於生成驗證碼的字符。建議使用數字及大寫英文字母。';
 $string['enable'] = '啟用驗證碼';
 $string['enable_desc'] = '在提交登入資料前，需要使用者完成驗證碼。';
 $string['length'] = '驗證碼長度';
 $string['length_desc'] = '驗證碼的字符數量。建議輸入 4。';
-$string['charset'] = '字符集';
-$string['charset_desc'] = '用於生成驗證碼的字符。建議使用數字及大寫英文字母。';
-$string['captchaanswer'] = '輸入驗證碼';
-$string['captchareload'] = '重新產生驗證碼';
+$string['pluginname'] = '登入驗證碼';
+$string['privacy:metadata'] = '登入驗證碼驗證外掛程式不會儲存個人資料。';
 $string['sample'] = '預覽';
 $string['sample_help'] = '此預覽用於測試目前設定的驗證碼效果。';
-$string['captchainvalid'] = '驗證碼錯誤，請重新輸入。';
-$string['captcha_disabled'] = '登入驗證碼已停用。';
-$string['privacy:metadata'] = '登入驗證碼驗證外掛程式不會儲存個人資料。';
+$string['settings'] = '登入驗證碼設定';

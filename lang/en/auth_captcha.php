@@ -22,19 +22,19 @@
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
 
-$string['pluginname'] = 'Login captcha';
-$string['settings'] = 'Login captcha settings';
 $string['auth_captchadescription'] = 'Adds a Gregwar image captcha to standard Moodle login submissions.';
+$string['captcha_disabled'] = 'The login captcha is disabled.';
+$string['captchaanswer'] = 'Enter captcha code';
+$string['captchainvalid'] = 'The captcha answer is incorrect. Please try again.';
+$string['captchareload'] = 'Generate a new captcha';
+$string['charset'] = 'Character set';
+$string['charset_desc'] = 'Characters used to generate codes. Digits and uppercase letters are recommended.';
 $string['enable'] = 'Enable captcha';
 $string['enable_desc'] = 'Require visitors to solve the captcha before submitting credentials.';
 $string['length'] = 'Code length';
 $string['length_desc'] = 'Number of characters in the captcha. Enter a value from 3 to 8.';
-$string['charset'] = 'Character set';
-$string['charset_desc'] = 'Characters used to generate codes. Digits and uppercase letters are recommended.';
-$string['captchaanswer'] = 'Enter captcha code';
-$string['captchareload'] = 'Generate a new captcha';
+$string['pluginname'] = 'Login captcha';
+$string['privacy:metadata'] = 'The Login captcha authentication plugin does not store personal data.';
 $string['sample'] = 'Preview';
 $string['sample_help'] = 'This preview shows a sample captcha for testing the current configuration.';
-$string['captchainvalid'] = 'The captcha answer is incorrect. Please try again.';
-$string['captcha_disabled'] = 'The login captcha is disabled.';
-$string['privacy:metadata'] = 'The Login captcha authentication plugin does not store personal data.';
+$string['settings'] = 'Login captcha settings';

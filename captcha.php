@@ -22,6 +22,8 @@
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
 
+// Public endpoint required to render CAPTCHA images for unauthenticated users.
+// phpcs:ignore moodle.Files.RequireLogin.Missing
 require('../../config.php');
 require_once(__DIR__ . '/vendor/autoload.php');
 

@@ -24,19 +24,19 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$string['pluginname'] = '登录验证码';
-$string['settings'] = '登录验证码设置';
 $string['auth_captchadescription'] = '为标准 Moodle 登录加入 Gregwar 图片验证码。';
+$string['captcha_disabled'] = '登录验证码已停用。';
+$string['captchaanswer'] = '输入验证码';
+$string['captchainvalid'] = '验证码错误，请重新输入。';
+$string['captchareload'] = '重新生成验证码';
+$string['charset'] = '字符集';
+$string['charset_desc'] = '用于生成验证码的字符。建议使用数字及大写英文字母。';
 $string['enable'] = '启用验证码';
 $string['enable_desc'] = '在提交登录资料前，需要使用者完成验证码。';
 $string['length'] = '验证码长度';
 $string['length_desc'] = '验证码的字符数量。建议输入 4。';
-$string['charset'] = '字符集';
-$string['charset_desc'] = '用于生成验证码的字符。建议使用数字及大写英文字母。';
-$string['captchaanswer'] = '输入验证码';
-$string['captchareload'] = '重新生成验证码';
+$string['pluginname'] = '登录验证码';
+$string['privacy:metadata'] = '登录验证码认证插件不会储存个人资料。';
 $string['sample'] = '预览';
 $string['sample_help'] = '此预览用于测试目前设置的验证码效果。';
-$string['captchainvalid'] = '验证码错误，请重新输入。';
-$string['captcha_disabled'] = '登录验证码已停用。';
-$string['privacy:metadata'] = '登录验证码认证插件不会储存个人资料。';
+$string['settings'] = '登录验证码设置';
