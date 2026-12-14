@@ -42,11 +42,14 @@ The plugin must be active in Moodle's auth chain. If you use LDAP or manual logi
 
 - `auth.php` — login-time validation
 - `captcha.php` — image generation
-- `lib.php` — front-end injection
+- `lib.php` — template and AMD injection
 - `settings.php` — admin configuration
 - `db/hooks.php` — hook registration
-- `classes/hook_callbacks.php` — footer HTML injection
-- `classes/hooks/output/before_http_headers.php` — final blocking check
+- `classes/hook_callbacks.php` — footer output callback
+- `classes/privacy/provider.php` — null Privacy API provider
+- `templates/captcha.mustache` — CAPTCHA form markup
+- `amd/src/captcha.js` — CAPTCHA client behavior
+- `thirdpartylibs.xml` — bundled third-party library documentation
 
 ## License
 
